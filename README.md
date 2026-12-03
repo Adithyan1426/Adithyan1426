@@ -69,4 +69,4 @@ Beginner-to-intermediate sketches covering LEDs, switches, potentiometers, binar
 ## 🤝 Connect With Me
 
 - GitHub: [Adithyan1426](https://github.com/Adithyan1426)
-- Email: your.adithyanb1201@gmail.com
+- Email: adithyanb1201@gmail.com
