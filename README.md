@@ -58,7 +58,9 @@ Beginner-to-intermediate sketches covering LEDs, switches, potentiometers, binar
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Adithyan1426&show_icons=true&theme=github_dark&hide_border=true)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Adithyan1426&layout=compact&langs_count=10&theme=github_dark&hide_border=true)
 
-![Contributions](https://ghchart.rshah.org/Adithyan1426)
+## 📈 GitHub Activity
+
+![Contributions](https://ghchart.rshah.org/2ea043/Adithyan1426)
 
 ---
 
