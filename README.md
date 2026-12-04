@@ -56,13 +56,14 @@ Beginner-to-intermediate sketches covering LEDs, switches, potentiometers, binar
 
 
 
+
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Adithyan1426&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Adithyan1426&show_icons=true&theme=tokyonight&include_all_commits=true)
 
 ## 💻 Most Used Languages
 
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Adithyan1426&layout=compact&theme=tokyonight)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Adithyan1426&layout=compact&theme=tokyonight&langs_count=8)
 
 
 ## 🔥 GitHub Streak
