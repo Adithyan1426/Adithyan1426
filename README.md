@@ -79,11 +79,7 @@ Beginner-to-intermediate sketches covering LEDs, switches, potentiometers, binar
 </p>
 
 
-## 📈 Contribution Graph
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/Adithyan1426" alt="Adithyan's GitHub Contribution Graph" />
-</p>
 
 
 ## 🤝 Connect With Me
