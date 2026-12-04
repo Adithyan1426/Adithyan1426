@@ -78,10 +78,11 @@ Beginner-to-intermediate sketches covering LEDs, switches, potentiometers, binar
   <img src="https://streak-stats.demolab.com?user=Adithyan1426&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
+
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adithyan1426&theme=tokyo-night" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/Adithyan1426" alt="Adithyan's GitHub Contribution Graph" />
 </p>
 
 
