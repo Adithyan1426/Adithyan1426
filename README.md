@@ -13,8 +13,8 @@ Electrical & Electronics Engineering student who likes working close to the hard
 | Area | Tools & Technologies |
 |------|----------------------|
 | **Languages** | C, C++, Python |
-| **Microcontrollers & Boards** | ESP32, STM32, ATSAME51, Arduino, Raspberry Pi |
-| **Protocols** | UART, SPI, I2C, CAN |
+| **Microcontrollers & Boards** | ESP32, STM32, ATSAME51, Arduino, Raspberry Pi,Pico |
+| **Protocols** | UART, SPI, I2C, CAN,USART |
 | **Operating Systems** | Linux (Ubuntu), Embedded Linux, FreeRTOS |
 | **Tools** | MPLAB X IDE, STM32CubeIDE, VS Code, Git & GitHub, KiCad, Proteus,Matlab |
 
@@ -76,7 +76,7 @@ Beginner-to-intermediate sketches covering LEDs, switches, potentiometers, binar
 
 
 
-## 🤝 Connect With Me
+## 🤝 Connect With Me 
 
 - GitHub: [Adithyan1426](https://github.com/Adithyan1426)
 - Email: adithyanb1201@gmail.com
