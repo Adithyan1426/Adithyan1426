@@ -16,7 +16,7 @@ Electrical & Electronics Engineering student who likes working close to the hard
 | **Microcontrollers & Boards** | ESP32, STM32, ATSAME51, Arduino, Raspberry Pi |
 | **Protocols** | UART, SPI, I2C, CAN |
 | **Operating Systems** | Linux (Ubuntu), Embedded Linux, FreeRTOS |
-| **Tools** | MPLAB X IDE, STM32CubeIDE, VS Code, Git & GitHub, KiCad, Proteus,Matlab |
+| **Tools** | MPLAB X IDE, STM32CubeIDE, VS Code, Git & GitHub, KiCad, Proteus,Matlab,Platform io |
 
 ---
 
